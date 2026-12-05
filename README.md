@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Zenless Zone Zero Trainer** for Windows.
 
 <p align="center">
-  <a href="https://zenlesszonezerotrainer.moltora.com/">
+  <a href="https://zenlesszonezerotrainer.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Zenless%20Zone%20Zero%20Trainer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Zenless Zone Zero Trainer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[zenlesszonezerotrainer.moltora.com](https://zenlesszonezerotrainer.moltora.com/)** |
-| **Full URL** | `https://zenlesszonezerotrainer.moltora.com/` |
+| **Direct link** | **[zenlesszonezerotrainer.agikol.xyz](https://zenlesszonezerotrainer.agikol.xyz/)** |
+| **Full URL** | `https://zenlesszonezerotrainer.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — zenlesszonezerotrainer.moltora.com](https://zenlesszonezerotrainer.moltora.com/)** (link above)
+1. Click **[Download — zenlesszonezerotrainer.agikol.xyz](https://zenlesszonezerotrainer.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://zenlesszonezerotrainer.moltora.com/"><strong>⬇ Download Zenless Zone Zero Trainer now</strong></a></p>
+<p align="center"><a href="https://zenlesszonezerotrainer.agikol.xyz/"><strong>⬇ Download Zenless Zone Zero Trainer now</strong></a></p>
 
 ---
 
